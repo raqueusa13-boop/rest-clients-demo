@@ -194,7 +194,7 @@ class private_api:
     def create_pool(self, name, algorithm, pool_host, pool_port, username, password):
         pool_data = {
             "name": name,
-            "algorithm": algorithm,
+            "algorithm": algorithm, Pl
             "stratumHostname": pool_host,
             "stratumPort": pool_port,
             "username": username,
@@ -315,10 +315,7 @@ if __name__ == "__main__":
         params = options.params
 
     try:
-        response = private_api.request(options.method, options.path, params, options.body)
-    except Exception as ex:
-        print("Unexpected error:", ex)
-        exit(1)
+        response = private_api.request(options.method, options.path, params,
 
     print(response)
     exit(0)
